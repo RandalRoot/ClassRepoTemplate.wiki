@@ -1,0 +1,4 @@
+# Welcome to the W19PY210A wiki!
+
+This site is only for students of the _**Winter 2019 Python 210 A**_ course at that UW.
+Please review the instructions on how to use this site here: [GitHub Instructions](https://uwpce-pythoncert.github.io/PythonCertDevel/modules/Git.html)
